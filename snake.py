@@ -13,6 +13,10 @@ screen = pygame.display.set_mode((SW, SH))
 pygame.display.set_caption("Snake Game")
 clock = pygame.time.Clock()
 
+def boas_vindas():
+    print("Bem-vindo ao Snake Game! :)")
+
+
 class Cobra:
     def __init__(self):
         self.x, self.y = BLOCK_SIZE, BLOCK_SIZE
